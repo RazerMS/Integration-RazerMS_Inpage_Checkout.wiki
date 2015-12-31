@@ -1,4 +1,4 @@
-Seamless Iframe Integration v1.0
+Seamless Iframe Integration Guide v1.0
 =======================================
 
 Important
@@ -32,6 +32,7 @@ Example
 <!-- Div element for iframe to be loaded -->
 <div id="MOLPAYCC"></div>
 ```
+View our [demo](http://www.molpay.com/seamlessiframe-demo/1.0/index.php) or [download](http://www.molpay.com/seamlessiframe-demo/download/seamlessiframe-demo-v1.0.zip).
 
 Usage
 -----
