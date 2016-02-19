@@ -1,4 +1,4 @@
-Seamless Iframe Integration Guide v1.0
+MOLPay Inpage Checkout Guide v1.0
 =======================================
 
 Important
