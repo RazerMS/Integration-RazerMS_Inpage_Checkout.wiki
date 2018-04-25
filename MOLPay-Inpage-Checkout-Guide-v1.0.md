@@ -51,47 +51,47 @@ Activate a MOLPay seamless iframe without writing JavaScript. Set <code>data-tog
 
 Options can be passed via data attributes or JavaScript. For data attributes, append the option name to <code>data-</code>, as in <code>data-mpsamount=""</code>.
 
-Name | Data Type (size) | M/O | Description
---- | --- | --- | --- | ---
-mpsmerchantid |	an{1..32} |	*M*	| Merchant login username provided by MOLPay.
-mpschannel |	an{3..32} |	*M* | Refer to **Appendix C** for more channel code.
-mpsamount |	ns{10,2} |	*M* |	The transaction amount in one bill. **Min accepted amount : 1.01**
-mpsorderid |	an{1..32} |	*M* |	Bill / Invoice no. provided by merchant.
-mpsbill_name |	a{1..128} |	*M* |	Buyer name.
-mpsbill_email |	ans{1..128} |	*M* |	Buyer email.
-mpsbill_mobile |	n{1..128} |	*M* |	Buyer mobile contact number.
-mpsbill_desc |	an{1..200} |	*M* |	Bill / Description provided by merchant / buyer.
-mpscountry |	a{2} |	*O* |	Buyer country.
-mpsvcode |	an{32} |	*C* | This is the data integrity protection hash string provided by merchant.
-mpscurrency |	a{3} |	*O* | Payment currency, E.g. MYR, SGD, USD & etc.
-mpslangcode |	a{2} |	*O* |	Default language, E.g. 'en' for default.
-mpsreturnurl |	ans{1..200} |	*O* |	Obsoleted. Used for multiple return URL. All URLs must be registered beforehand with MOLPay.
-mpsccbox | ans |	*M* |	Element id or class name to show the iframe. E.g. #MOLPAYCC, .MOLPAYCC.
+|Name | Data Type (size) | M/O | Description
+--- | --- | --- | --- 
+|mpsmerchantid |	an{1..32} |	*M*	| Merchant login username provided by MOLPay.
+|mpschannel    |	an{3..32} |	*M* | Refer to **Appendix C** for more channel code.
+|mpsamount |	ns{10,2} |	*M* |	The transaction amount in one bill. **Min accepted amount : 1.01**
+|mpsorderid |	an{1..32} |	*M* |	Bill / Invoice no. provided by merchant.
+|mpsbill_name |	a{1..128} |	*M* |	Buyer name.
+|mpsbill_email |	ans{1..128} |	*M* |	Buyer email.
+|mpsbill_mobile |	n{1..128} |	*M* |	Buyer mobile contact number.
+|mpsbill_desc |	an{1..200} |	*M* |	Bill / Description provided by merchant / buyer.
+|mpscountry |	a{2} |	*O* |	Buyer country.
+|mpsvcode |	an{32} |	*C* | This is the data integrity protection hash string provided by merchant.
+|mpscurrency |	a{3} |	*O* | Payment currency, E.g. MYR, SGD, USD & etc.
+|mpslangcode |	a{2} |	*O* |	Default language, E.g. 'en' for default.
+|mpsreturnurl |	ans{1..200} |	*O* |	Obsoleted. Used for multiple return URL. All URLs must be registered beforehand with MOLPay.
+|mpsccbox | ans |	*M* |	Element id or class name to show the iframe. E.g. #MOLPAYCC, .MOLPAYCC.
 
 Appendix A: Data Type Details
 --------------------------------
-No | Code | Description
+|No | Code | Description
 ----|------|----
-1. | a | Letters, A-Za-z
-2. | n | Numbers, 0-9
-3. | s | Symbols, .:|?*,!&_-
-4. | {x} | Fixed length x
-5. | {y..x} | Length range: y – x
-6. | {y,x} | Number range: 0-9. 0-9
+|1. | a | Letters, A-Za-z
+|2. | n | Numbers, 0-9
+|3. | s | Symbols, .:|?*,!&_-
+|4. | {x} | Fixed length x
+|5. | {y..x} | Length range: y – x
+|6. | {y,x} | Number range: 0-9. 0-9
 
 Appendix B: M/O Details
 --------------------------------
-No | Code | Description
+|No | Code | Description
 ----|------|----
-1. | M | Mandatory field.
-2. | O | Optional field, value can be empty.
-3. | C | Conditional
+|1. | M | Mandatory field.
+|2. | O | Optional field, value can be empty.
+|3. | C | Conditional
 
 Appendix C: Channel details (mpschannel)
 --------------------------------
-No | Code | Description| Type
+|No | Code | Description| Type
 ----|------|-----|--------
-1. | credit | Credit Card/ Debit Card | Credit Card
+|1. | credit | Credit Card/ Debit Card | Credit Card
 
 Data attributes for individual MOLPay seamless iframe
 ----------------------------------------------
