@@ -66,6 +66,7 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 |mpscurrency |	a{3} |	*O* | Payment currency, E.g. MYR, SGD, USD & etc.
 |mpslangcode |	a{2} |	*O* |	Default language, E.g. 'en' for default.
 |mpsreturnurl |	ans{1..200} |	*O* |	Obsoleted. Used for multiple return URL. All URLs must be registered beforehand with MOLPay.
+|mpstokenstatus | n[0/1] | *O* | To tokenized the transaction. |
 |mpsccbox | ans |	*M* |	Element id or class name to show the iframe. E.g. #MOLPAYCC, .MOLPAYCC.
 
 Appendix A: Data Type Details
