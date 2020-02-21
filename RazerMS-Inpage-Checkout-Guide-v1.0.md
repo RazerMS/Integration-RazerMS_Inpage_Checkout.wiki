@@ -1,4 +1,4 @@
-Razer Merchant Services Inpage Checkout Guide v1.0
+RazerMS Inpage Checkout Guide v1.0
 =======================================
 
 Important
