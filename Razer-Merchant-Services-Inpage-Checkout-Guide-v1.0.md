@@ -1,4 +1,4 @@
-RazerMS Inpage Checkout Guide v1.0
+Razer Merchant Services Inpage Checkout Guide v1.0
 =======================================
 
 Important
@@ -94,7 +94,7 @@ Appendix C: Channel details (mpschannel)
 ----|------|-----|--------
 |1. | credit | Credit Card/ Debit Card | Credit Card
 
-Data attributes for individual RazerMS seamless iframe
+Data attributes for individual Razer Merchant Services seamless iframe
 ----------------------------------------------
 Options for individual MOLPay seamless iframe can alternatively be specified through the use of data attributes, as explained above.
 
@@ -111,5 +111,5 @@ Sales/Reseller Enquiry : [sales-sa@razer.com](mailto:sales-sa@razer.com) <br>
 Marketing Campaign : [marketing-sa@razer.com](mailto:marketing-sa@razer.com) <br>
 Channel/Partner Enquiry : [channel-sa@razer.com](mailto:channel-sa@razer.com) <br>
 Media Contact : [media-sa@razer.com](mailto:media-sa@razer.com) <br>
-R&D and Tech-related Suggestion : [technical@molpay.com](mailto:technical-sa@razer.com) <br>
+R&D and Tech-related Suggestion : [technical-sa@razer.com](mailto:technical-sa@razer.com) <br>
 Abuse Reporting : [abuse-sa@razer.com](mailto:abuse-sa@razer.com)
