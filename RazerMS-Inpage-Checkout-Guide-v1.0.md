@@ -94,7 +94,7 @@ Appendix C: Channel details (mpschannel)
 ----|------|-----|--------
 |1. | credit | Credit Card/ Debit Card | Credit Card
 
-Data attributes for individual Razer Merchant Services seamless iframe
+Data attributes for individual RazerMS seamless iframe
 ----------------------------------------------
 Options for individual MOLPay seamless iframe can alternatively be specified through the use of data attributes, as explained above.
 
