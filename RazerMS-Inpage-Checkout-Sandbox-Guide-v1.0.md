@@ -1,4 +1,4 @@
-RazerMS Inpage Checkout Guide v1.0
+RazerMS Inpage Checkout Sandbox Guide v1.0
 =======================================
 
 Important
