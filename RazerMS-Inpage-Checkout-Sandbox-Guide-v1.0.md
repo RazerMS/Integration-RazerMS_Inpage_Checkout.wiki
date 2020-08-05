@@ -15,9 +15,9 @@ Getting started
 Include below javascript library in your web.
 
 ```html
- <!-- jQuery (necessary for MOLPay Seamless JavaScript plugins) -->
+ <!-- jQuery (necessary for RazerMS Seamless JavaScript plugins) -->
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
- <script src="https://sandbox.molpay.com/MOLPay/API/seamlessiframe/js/1.0/MOLPay_seamlessiframe.deco.js"></script> 
+ <script src="https://sandbox.merchant.razer.com/RMS/API/seamlessiframe/js/1.0/MOLPay_seamlessiframe.deco.js"></script> 
 ```
 
 Example
@@ -25,7 +25,7 @@ Example
 
 ![Seamless Iframe Demo](http://www.molpay.com/seamlessiframe-demo/images/seamlessiframe-v1.0.png "Example Button")
 ```html
-<!-- Radio button trigger MOLPay Seamless Iframe -->
+<!-- Radio button trigger RazerMS Seamless Iframe -->
 <input type="radio" name="payment_options" id="paymentcredit_alb-paymex" value="credit" data-toggle="molpayseamlessiframe" data-mpsmerchantid="MOLPay_seamless_Dev" data-mpschannel="credit" data-mpsamount="1.20" data-mpsorderid="TEST1139669863" data-mpsbill_name="MOLPay Demo" data-mpsccbox="#MOLPAYCC" required />
 ```
 ```html
@@ -37,11 +37,11 @@ View our [demo](https://www.molpay.com/seamlessiframe-sandbox-demo/1.0/) or [dow
 Usage
 -----
 
-The MOLPay seamless iframe plugin process your button, via data attributes.
+The RazerMS seamless iframe plugin process your button, via data attributes.
 
 <h3>Via data attributes</h3>
 
-Activate a MOLPay seamless iframe without writing JavaScript. Set <code>data-toggle="molpayseamlessiframe"</code> on a controller element, like a radio button, along with a <code>data-mpsamount="1.01"</code> to set value.
+Activate a RazerMS seamless iframe without writing JavaScript. Set <code>data-toggle="molpayseamlessiframe"</code> on a controller element, like a radio button, along with a <code>data-mpsamount="1.01"</code> to set value.
 
 ```html
 <input type="radio" data-toggle="molpayseamlessiframe">Pay by Credit/Debit Card</button> 
@@ -53,7 +53,7 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 
 |Name | Data Type (size) | M/O | Description
 --- | --- | --- | --- 
-|mpsmerchantid |	an{1..32} |	*M*	| Merchant login username provided by MOLPay.
+|mpsmerchantid |	an{1..32} |	*M*	| Merchant login username provided by RazerMS.
 |mpschannel    |	an{3..32} |	*M* | Refer to **Appendix C** for more channel code.
 |mpsamount |	ns{10,2} |	*M* |	The transaction amount in one bill. **Min accepted amount : 1.01**
 |mpsorderid |	an{1..32} |	*M* |	Bill / Invoice no. provided by merchant.
@@ -65,7 +65,7 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 |mpsvcode |	an{32} |	*C* | This is the data integrity protection hash string provided by merchant.
 |mpscurrency |	a{3} |	*O* | Payment currency, E.g. MYR, SGD, USD & etc.
 |mpslangcode |	a{2} |	*O* |	Default language, E.g. 'en' for default.
-|mpsreturnurl |	ans{1..200} |	*O* |	Obsoleted. Used for multiple return URL. All URLs must be registered beforehand with MOLPay.
+|mpsreturnurl |	ans{1..200} |	*O* |	Obsoleted. Used for multiple return URL. All URLs must be registered beforehand with RazerMS.
 |mpstokenstatus | n[0/1] | *O* | To tokenized the transaction. |
 |mpsccbox | ans |	*M* |	Element id or class name to show the iframe. E.g. #MOLPAYCC, .MOLPAYCC.
 
@@ -96,11 +96,11 @@ Appendix C: Channel details (mpschannel)
 
 Data attributes for individual RazerMS seamless iframe
 ----------------------------------------------
-Options for individual MOLPay seamless iframe can alternatively be specified through the use of data attributes, as explained above.
+Options for individual RazerMS seamless iframe can alternatively be specified through the use of data attributes, as explained above.
 
 Return Parameters
 -----------------
-- All return parameters are same as described in MOLPay API for merchant. 
+- All return parameters are same as described in RazerMS API for merchant. 
 - Merchant can use the same return URL script for this seamless iframe integration.
 - Once payment done, existing page will be replaced by the merchant return URL.
 
