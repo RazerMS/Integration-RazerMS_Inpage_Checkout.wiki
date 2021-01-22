@@ -63,7 +63,7 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 |mpscurrency |	a{3} |	*O* | Payment currency, E.g. MYR, SGD, USD & etc.
 |mpslangcode |	a{2} |	*O* |	Default language, E.g. 'en' for default.
 |mpsreturnurl |	ans{1..200} |	*O* |	Obsoleted. Used for multiple return URL. All URLs must be registered beforehand with RazerMS.
-|non_3DS | n[0/1] | *O* | Applicable to card processing via specific processor using specific currency for pre-approved partner only. <br> Equal to 0 by default and 1 for non-3DS transaction |
+|non_3ds | n[0/1] | *O* | Applicable to card processing via specific processor using specific currency for pre-approved partner only. <br> Equal to 0 by default and 1 for non-3DS transaction |
 |mpstcctype | a{4} | *O* | SALS <br> AUTS (For card payment only, please inform support-sa@razer.com in advanced before starting using pre-auth payment) |
 |mpstokenstatus | n[0/1] | *O* | To tokenized the transaction. |
 |mpsccbox | ans |	*M* |	Element id or class name to show the iframe. E.g. #MOLPAYCC, .MOLPAYCC.
