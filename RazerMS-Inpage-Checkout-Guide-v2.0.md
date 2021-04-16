@@ -61,7 +61,7 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 |mpscountry |	a{2} |	*O* |	Buyer country.
 |mpsvcode |	an{32} |	*C* | This is the data integrity protection hash string provided by merchant.
 |mpscurrency |	a{3} |	*O* | Payment currency, E.g. MYR, SGD, USD & etc.
-|mpslangcode |	a{2} |	*O* |	Default language, E.g. 'en' for default.
+|mpslangcode |	a{2} |	*O* |	Default language, E.g. 'en' for default.<br>Valid value : 'en', 'cn', 'encn'
 |mpsreturnurl |	ans{1..200} |	*O* |	Obsoleted. Used for multiple return URL. All URLs must be registered beforehand with RazerMS.
 |non_3ds | n[0/1] | *O* | Applicable to card processing via specific processor using specific currency for pre-approved partner only. <br> Equal to 0 by default and 1 for non-3DS transaction |
 |mpstcctype | a{4} | *O* | SALS <br> AUTH (For card payment only, please inform support-sa@razer.com in advanced before starting using pre-auth payment) |
