@@ -91,7 +91,7 @@ Appendix A: Data Type Details
 |5. | {y..x} | Length range: y – x
 |6. | {y,x} | Number range: 0-9. 0-9
 
-Appendix B: M/O Details
+Appendix B: M/O/C Details
 --------------------------------
 |No | Code | Description
 ----|------|----
