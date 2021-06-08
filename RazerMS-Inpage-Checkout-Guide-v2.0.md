@@ -58,7 +58,19 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 |mpsbill_email |	ans{1..128} |	*M* |	Buyer email.
 |mpsbill_mobile |	n{1..128} |	*M* |	Buyer mobile contact number.
 |mpsbill_desc |	an{1..200} |	*M* |	Bill / Description provided by merchant / buyer.
-|mpscountry |	a{2} |	*O* |	Buyer country.
+|mpsbill_add_line1|	an{1..200} |	*O* |	The first line of the buyer's address. (If mpsbill_add_line1 present then all mpsbill_* parameter need to be present)
+|mpsbill_add_line2|	an{1..200} |	*O* |	The second line of the buyer's address.
+|mpsbill_zip|	an{1..10} |	*O* |	The zipcode of the buyer's address.
+|mpsbill_city|	an{1..128} |	*O* |	The city of the buyer's address
+|mpsbill_state|	an{1..64} |	*O* |	The state of the buyer's address.
+|mpscountry |	a{2} |	*O* |	Buyer country. (If not present, Default value will be 'MY')
+|mpsship_name|	an{1..128} |	*O* |	Bill / Description provided by merchant / buyer.
+|mpsship_add_line1|	an{1..200} |	*O* |	The first line of the shipping address. (If mpsship_add_line1 present then all mpsbill_* parameter need to be present)
+|mpsship_add_line2|	an{1..200} |	*O* |	The second line of the shipping address.
+|mpsship_zip|	n{1..10} |	*O* |	The zipcode of the shipping address.
+|mpsship_city|	an{1..128} |	*O* |	The city of the shipping address.
+|mpsship_state|	an{1..64} |	*O* |	The state of the shipping address.
+|mpsship_country|	a{2} |	*O* |	The countryof the shipping address.
 |mpsvcode |	an{32} |	*C* | This is the data integrity protection hash string provided by merchant.
 |mpscurrency |	a{3} |	*O* | Payment currency, E.g. MYR, SGD, USD & etc.
 |mpslangcode |	a{2} |	*O* |	Default language, E.g. 'en' for default.<br>Valid value : 'en', 'cn', 'encn'
