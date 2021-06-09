@@ -64,7 +64,7 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 |mpsbill_city|	an{1..128} |	*C* |	The city of the buyer's address
 |mpsbill_state|	an{1..64} |	*C* |	The state of the buyer's address.
 |mpscountry |	a{2} |	*C* |	Buyer country. 
-|mpsship_name|	an{1..128} |	*C* |	Bill / Description provided by merchant / buyer.
+|mpsship_name|	an{1..128} |	*C* |	The receiver name of the shipping address.
 |mpsship_add_line1|	an{1..200} |	*O* |	The first line of the shipping address. (If mpsship_add_line1 present then all mpsbill_* parameter with conditional need to be present)
 |mpsship_add_line2|	an{1..200} |	*O* |	The second line of the shipping address.
 |mpsship_zip|	n{1..10} |	*C* |	The zipcode of the shipping address.
