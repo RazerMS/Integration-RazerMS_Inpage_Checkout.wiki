@@ -58,14 +58,14 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 |mpsbill_email |	ans{1..128} |	*M* |	Buyer email.
 |mpsbill_mobile |	n{1..128} |	*M* |	Buyer mobile contact number.
 |mpsbill_desc |	an{1..200} |	*M* |	Bill / Description provided by merchant / buyer.
-|mpsbill_add_line1|	an{1..200} |	*O* |	The first line of the buyer's address. (If mpsbill_add_line1 present then all mpsbill_* parameter with Conditional need to be present)
+|mpsbill_add_line1|	an{1..200} |	*O* |	The first line of the buyer's address. **(If mpsbill_add_line1 present then all mpsbill_ parameter with Conditional need to be present)**
 |mpsbill_add_line2|	an{1..200} |	*O* |	The second line of the buyer's address.
 |mpsbill_zip|	an{1..10} |	*C* |	The zipcode of the buyer's address.
 |mpsbill_city|	an{1..128} |	*C* |	The city of the buyer's address
 |mpsbill_state|	an{1..64} |	*C* |	The state of the buyer's address.
 |mpscountry |	a{2} |	*C* |	Buyer country. 
 |mpsship_name|	an{1..128} |	*C* |	The receiver name of the shipping address.
-|mpsship_add_line1|	an{1..200} |	*O* |	The first line of the shipping address. (If mpsship_add_line1 present then all mpsbill_* parameter with conditional need to be present)
+|mpsship_add_line1|	an{1..200} |	*O* |	The first line of the shipping address. **(If mpsship_add_line1 present then all mpsbill_ parameter with conditional need to be present)**
 |mpsship_add_line2|	an{1..200} |	*O* |	The second line of the shipping address.
 |mpsship_zip|	n{1..10} |	*C* |	The zipcode of the shipping address.
 |mpsship_city|	an{1..128} |	*C* |	The city of the shipping address.
