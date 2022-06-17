@@ -113,6 +113,7 @@ Appendix C: Channel details (mpschannel)
 |-----|---------|-------------------------|-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1.  | credit  | Credit Card/ Debit Card | Credit Card | MY, MYR, CC (TxnType: SALS, AUTH)                                                                                                                                                                                                                                                                                   |
 | 2.  | creditT | Credit Card/ Debit Card | Credit Card | Worldwide, MultiCurrency, CC (TxnType: SALS, AUTH)<br>AWG, AUD, BSD, BHD, BBD, BYR, BZD, BRL, BIF, CAD, KYD, CNY, HRK, CZK, DKK, DOP, XCD, EUR, GYD, HKD, HUF, INR, ILS, JMD, JPY, KWD, LTL, MYR, MXN, ANG, NZD, NOK, OMR, PLN, GBP, RON, RUB, SAR, RSD, SGD, ZAR, KRW, SRD, SEK, CHF, TWD, TTD, THB, TRY, AED, USD |
+| 3.  | Crypto_tripleA | Cryptocurrency<br>(BTC, ETH & USDT) | Wallet | USD, MYR, SGD, EUR |
 
 Data attributes for individual RazerMS seamless iframe
 ----------------------------------------------
