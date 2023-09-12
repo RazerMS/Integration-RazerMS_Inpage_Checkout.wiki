@@ -87,7 +87,7 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 | mpstcctype        | a{4}             | *O*   | SALS <br> AUTH (For card payment only, please inform support-sa@razer.com in advanced before starting using pre-auth payment)                                        |
 | mpstokenstatus    | n[0/1]           | *O*   | To tokenized the transaction.                                                                                                                                        |
 | mpstoken          | ans              | *O*   | To make payment with the card token.                                                                                                                                        |
-| mpscustomerid     | ans              | *O*   | *Mandatory is buyer want to make payment with the card token.<br> Pass when the customer already have existing card                                                                                                                                          |
+| mpscustomerid     | ans              | *O*   | *Mandatory when merchant want to allow the buyer wants to make payment with the card token.                                                                                                                                          |
 | mpsccbox          | ans              | 	*M*  | 	Element id or class name to show the iframe. E.g. #MOLPAYCC, .MOLPAYCC.                                                                                             |
 
 Appendix A: Data Type Details
