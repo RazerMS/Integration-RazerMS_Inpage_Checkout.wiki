@@ -27,7 +27,7 @@ Example
 
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
  <script> var API_HOST = "https://pay.merchant.razer.com"; </script>
- <script src="https://www.onlinepayment.com.my/RMS/API/seamlessiframe/js/2.0/MOLPay_seamlessiframe.deco.js"></script> 
+ <script src="https://pay.merchant.razer.com/RMS/API/seamlessiframe/js/2.0/MOLPay_seamlessiframe.deco.js"></script> 
 ```
 
 ```html
