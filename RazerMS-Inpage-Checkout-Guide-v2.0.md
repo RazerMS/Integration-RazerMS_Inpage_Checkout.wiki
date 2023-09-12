@@ -86,6 +86,8 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 | non_3ds           | n[0/1]           | *O*   | Applicable to card processing via specific processor using specific currency for pre-approved partner only. <br> Equal to 0 by default and 1 for non-3DS transaction |
 | mpstcctype        | a{4}             | *O*   | SALS <br> AUTH (For card payment only, please inform support-sa@razer.com in advanced before starting using pre-auth payment)                                        |
 | mpstokenstatus    | n[0/1]           | *O*   | To tokenized the transaction.                                                                                                                                        |
+| mpstoken          | ans              | *O*   | To make payment with the card token.                                                                                                                                        |
+| mpscustomerid     | ans              | *O*   | *Mandatory is buyer want to make payment with the card token.<br> Pass when the customer already have existing card                                                                                                                                          |
 | mpsccbox          | ans              | 	*M*  | 	Element id or class name to show the iframe. E.g. #MOLPAYCC, .MOLPAYCC.                                                                                             |
 
 Appendix A: Data Type Details
