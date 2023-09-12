@@ -15,7 +15,7 @@ URL
 -----
 ```html
  <!-- URL for jQuery -->
- Production : https://www.onlinepayment.com.my
+ Production : https://pay.merchant.razer.com
  Sandbox    : https://sandbox.merchant.razer.com
  UAT        : https://uat.onlinepayment.com.my
 ```
@@ -26,7 +26,7 @@ Example
  <!-- jQuery (necessary for RazerMS Seamless JavaScript plugins) -->
 
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
- <script> var API_HOST = "https://www.onlinepayment.com.my"; </script>
+ <script> var API_HOST = "https://pay.merchant.razer.com"; </script>
  <script src="https://www.onlinepayment.com.my/RMS/API/seamlessiframe/js/2.0/MOLPay_seamlessiframe.deco.js"></script> 
 ```
 
